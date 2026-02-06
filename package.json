@@ -1,0 +1,24 @@
+{
+  "name": "ticktick-cn",
+  "version": "1.0.0",
+  "description": "滴答清单国内版 - 针对中国用户优化的 TickTick CLI 工具",
+  "type": "module",
+  "scripts": {
+    "tt": "bun run scripts/ticktick-cn.ts",
+    "任务": "bun run scripts/ticktick-cn.ts",
+    "清单": "bun run scripts/ticktick-cn.ts"
+  },
+  "bin": {
+    "ticktick-cn": "./scripts/ticktick-cn.ts",
+    "tt": "./scripts/ticktick-cn.ts"
+  },
+  "keywords": ["ticktick", "滴答清单", "任务管理", "todo", "国内版"],
+  "author": "OpenClaw Community",
+  "dependencies": {
+    "commander": "^12.0.0",
+    "open": "^10.0.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.0.0"
+  }
+}
